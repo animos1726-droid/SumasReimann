@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumas de Riemann - Proyecto MAT ING I</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Sumas de Riemann - Proyecto MAT ING I</h1>
+        <p class="subtitle">Cálculo de áreas bajo la curva mediante aproximaciones numéricas</p>
+    </header>
+    
+    <div class="container">
+        <div class="panel">
+            <h2>Configuración de la Función</h2>
+            
+            <div class="input-group">
+                <label for="function">Función f(x):</label>
+                <input type="text" id="function" value="x^2" placeholder="Ej: x^2, sin(x), x^3+2*x">
+                <small>Usa la sintaxis de JavaScript: x^2, Math.sin(x), Math.exp(x), etc.</small>
+            </div>
+            
+            <div class="input-group">
+                <label for="intervalA">Límite inferior (a):</label>
+                <input type="number" id="intervalA" value="0" step="any">
+            </div>
+            
+            <div class="input-group">
+                <label for="intervalB">Límite superior (b):</label>
+                <input type="number" id="intervalB" value="4" step="any">
+            </div>
+            
+            <div class="input-group">
+                <label for="partitions">Número de particiones (n):</label>
+                <input type="number" id="partitions" value="10" min="1" max="100" readonly>
+                <small>Fijado en 10 particiones para simplificar</small>
+            </div>
+            
+            <div class="method-buttons">
+                <button id="leftBtn" class="active">Izquierda</button>
+                <button id="rightBtn">Derecha</button>
+                <button id="midpointBtn">Punto Medio</button>
+            </div>
+            
+            <div class="result" id="result">
+                
+            </div>
+            
+            <div class="error" id="error"></div>
+        </div>
+        
+        <div class="panel">
+            <h2>Gráfica de la Función</h2>
+            <canvas id="graphCanvas"></canvas>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Proyecto MAT ING I - Implementación de Sumas de Riemann</p>
+        <p>Fecha de entrega: 7 de noviembre de 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
